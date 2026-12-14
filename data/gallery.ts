@@ -32,8 +32,9 @@ export const gallery = {
   events: [
    
     "/images/events/img-1953.jpg",
-    "/images/events/img-1942.jpg",
-    "/images/events/img-1488.jpg",
+    
+    "/images/events/e6.jpeg",
+    "/images/events/e7.jpeg",
     "/images/events/img-1467.jpg",
     "/images/events/img-1070.jpg",
     "/images/events/img-1067.jpg",

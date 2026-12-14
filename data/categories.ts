@@ -1,42 +1,35 @@
-export const categories = [{
+
+export const categories = [
+  {
+    name: "Cinematic Video",
+    slug: "cinematic",
+    description: "Frames that feel like cinema.",
+    image: "/images/cinematic/c1.jpg",
+  },
+  {
     name: "Events",
     slug: "events",
     description: "Energy, people and atmosphere.",
     image: "/images/events/img-1467.jpg",
   },
-
   {
     name: "Portraits",
     slug: "portraits",
     description: "Faces, emotions and stories.",
     image: "/images/portraits/f8.PNG",
   },
-
   {
     name: "Moment",
     slug: "random",
     description: "Love, laughter and unforgettable moments.",
     image: "/images/random/r4.jpg",
   },
-
-  
-
-  
-
   {
     name: "Wildlife",
     slug: "wildlife",
     description: "Quiet moments from nature.",
     image: "/images/wildlife/img-1196.jpg",
   },
-
-  {
-    name: "Cinematic",
-    slug: "cinematic",
-    description: "Frames that feel like cinema.",
-    image: "/images/cinematic/c1.jpg",
-  },
-
   {
     name: "BTS",
     slug: "bts",
