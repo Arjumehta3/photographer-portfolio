@@ -58,11 +58,11 @@ export const gallery = {
   ],
 
   cinematic: [
-    "/images/cinematic/v1.mp4",
-    "/images/cinematic/v2.mp4",
-    "/images/cinematic/v3.mp4",
-    "/images/cinematic/v4.mp4",
-    "/images/cinematic/v5.mp4",
-    "/images/cinematic/v6.mp4",
-  ],
+  "/images/cinematic/v1.mp4",
+  "/images/cinematic/v2.mp4",
+  "/images/cinematic/v3.mp4",
+  "https://drive.google.com/file/d/1L81FwnfoFS30oL-vRbK-NBBSiuIYxUGc/preview",
+  "/images/cinematic/v5.mp4",
+  "/images/cinematic/v6.mp4",
+],
 };
