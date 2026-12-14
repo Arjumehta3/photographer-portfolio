@@ -44,6 +44,7 @@ export default function GalleryCard({
       {isVideo ? (
         <video
           src={image}
+          poster={image.replace(/\.mp4$/i, ".jpg")}
           muted
           loop
           ref={videoRef}
