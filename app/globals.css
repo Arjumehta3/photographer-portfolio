@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-serif: "Bebas Neue", Impact, sans-serif;
+  --font-mono: "Share Tech Mono", monospace;
+  --color-neon: #bf5fff;
+  --color-black: #06060f;
+  --color-background: #0a0a1a;
+  --color-foreground: #e8e8f0;
+  --color-accent: #ffc20e;
+  --color-muted: #94a3b8;
+  --color-border: #2a2a4a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* ===== Neon / anime style ===== */
+body { font-family: var(--font-sans); }
+h1, h2, h3 { font-family: var(--font-serif); letter-spacing: 0.04em; }
+
+/* small spaced labels, links and buttons use the tech font */
+[class*="tracking-[0."] { font-family: var(--font-mono); }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--color-background); }
+::-webkit-scrollbar-thumb { background: var(--color-accent); border-radius: 4px; }
+
+.aurora {
+  background:
+    radial-gradient(ellipse at 15% 20%, rgb(255 194 14 / 0.14), transparent 55%),
+    radial-gradient(ellipse at 85% 80%, rgb(191 95 255 / 0.18), transparent 55%);
+}
+
+.speed-line {
+  position: absolute;
+  left: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-accent), transparent);
+  opacity: 0;
+  animation: speed 3s linear infinite;
+}
+@keyframes speed {
+  from { transform: translateX(-100%); opacity: 0.5; }
+  to { transform: translateX(100vw); opacity: 0.5; }
+}
+
+.glitch { position: relative; display: block; width: fit-content; }
+.glitch::before, .glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+}
+.glitch::before { color: var(--color-accent); animation: glitch-a 4s steps(1) infinite; }
+.glitch::after { color: var(--color-neon); animation: glitch-b 4s steps(1) infinite; }
+@keyframes glitch-a {
+  90% { opacity: 1; transform: translate(-4px, 1px); clip-path: inset(10% 0 60% 0); }
+  94% { opacity: 1; transform: translate(3px, -1px); clip-path: inset(55% 0 15% 0); }
+  98% { opacity: 0; }
+}
+@keyframes glitch-b {
+  91% { opacity: 1; transform: translate(4px, -1px); clip-path: inset(65% 0 5% 0); }
+  95% { opacity: 1; transform: translate(-3px, 1px); clip-path: inset(25% 0 45% 0); }
+  98% { opacity: 0; }
+}
+
+.typewriter {
+  display: inline-block;
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid var(--color-accent);
+  animation: typing 2.5s steps(34) both, caret 0.8s step-end infinite;
+}
+@keyframes typing { from { width: 0; } to { width: 34.5ch; } }
+@keyframes caret { 50% { border-color: transparent; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .speed-line, .glitch::before, .glitch::after { display: none; }
+  .typewriter { animation: none; }
+}
