@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useEffect, useRef, useState } from "react";
@@ -14,8 +15,14 @@ export default function GalleryGrid({ images }: GalleryGridProps) {
   const selectedImage =
     selectedIndex !== null ? images[selectedIndex] : null;
 
+  // Detect Google Drive video
+  const isDriveVideo = selectedImage
+    ? selectedImage.includes("drive.google.com")
+    : false;
+
+  // Detect local video
   const isVideo = selectedImage
-    ? /\.(mp4|webm|ogg)$/i.test(selectedImage)
+    ? /\.(mp4|webm|ogg)$/i.test(selectedImage) || isDriveVideo
     : false;
 
   // =========================
@@ -57,6 +64,8 @@ export default function GalleryGrid({ images }: GalleryGridProps) {
   // =========================
 
   const handleWheel = (event: React.WheelEvent<HTMLDivElement>) => {
+    // Zoom only for images and local videos
+    if (isDriveVideo) return;
 
     setZoom((current) => {
       if (event.deltaY < 0) {
@@ -67,11 +76,18 @@ export default function GalleryGrid({ images }: GalleryGridProps) {
     });
   };
 
-  // Swipe left / right on phones
+  // =========================
+  // SWIPE LEFT / RIGHT
+  // =========================
+
   const touchX = useRef(0);
+
   const handleTouchEnd = (event: React.TouchEvent) => {
-    const distance = event.changedTouches[0].clientX - touchX.current;
+    const distance =
+      event.changedTouches[0].clientX - touchX.current;
+
     if (Math.abs(distance) < 60) return;
+
     if (distance < 0) nextImage();
     else previousImage();
   };
@@ -96,12 +112,10 @@ export default function GalleryGrid({ images }: GalleryGridProps) {
         previousImage();
       }
 
-      // Keyboard zoom in
       if (event.key === "+" || event.key === "=") {
         setZoom((value) => Math.min(value + 0.15, 3));
       }
 
-      // Keyboard zoom out
       if (event.key === "-") {
         setZoom((value) => Math.max(value - 0.15, 1));
       }
@@ -163,12 +177,12 @@ export default function GalleryGrid({ images }: GalleryGridProps) {
           className="fixed inset-0 z-[100] flex items-center justify-center bg-black/95 p-4 backdrop-blur-sm"
           onClick={closeViewer}
           onWheel={handleWheel}
-          onTouchStart={(e) => (touchX.current = e.touches[0].clientX)}
+          onTouchStart={(e) => {
+            touchX.current = e.touches[0].clientX;
+          }}
           onTouchEnd={handleTouchEnd}
         >
-          {/* =========================
-              TOP BAR
-          ========================= */}
+          {/* TOP BAR */}
 
           <div className="absolute left-0 right-0 top-0 z-20 flex items-center justify-between px-5 py-5 md:px-8">
             <span className="text-[9px] tracking-[0.2em] text-white/50">
@@ -187,9 +201,7 @@ export default function GalleryGrid({ images }: GalleryGridProps) {
             </button>
           </div>
 
-          {/* =========================
-              PREVIOUS
-          ========================= */}
+          {/* PREVIOUS */}
 
           {images.length > 1 && (
             <button
@@ -205,15 +217,24 @@ export default function GalleryGrid({ images }: GalleryGridProps) {
             </button>
           )}
 
-          {/* =========================
-              MEDIA
-          ========================= */}
+          {/* MEDIA */}
 
           <div
-            className="flex max-h-[90vh] max-w-[90vw] items-center justify-center overflow-auto cursor-zoom-in"
+            className={`flex max-h-[90vh] max-w-[90vw] items-center justify-center overflow-auto ${
+              isDriveVideo ? "" : "cursor-zoom-in"
+            }`}
             onClick={(event) => event.stopPropagation()}
           >
-            {isVideo ? (
+            {isDriveVideo ? (
+              <iframe
+                key={selectedImage}
+                src={selectedImage}
+                title="Cinematic Video"
+                allow="autoplay; fullscreen; picture-in-picture"
+                allowFullScreen
+                className="h-[80vh] w-[85vw] max-w-[1200px] rounded-lg border-0"
+              />
+            ) : isVideo ? (
               <video
                 key={selectedImage}
                 src={selectedImage}
@@ -243,9 +264,7 @@ export default function GalleryGrid({ images }: GalleryGridProps) {
             )}
           </div>
 
-          {/* =========================
-              NEXT
-          ========================= */}
+          {/* NEXT */}
 
           {images.length > 1 && (
             <button

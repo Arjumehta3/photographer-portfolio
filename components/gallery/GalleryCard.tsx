@@ -1,7 +1,8 @@
+
 "use client";
 
 import Image from "next/image";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import imageSizes from "@/data/image-sizes.json";
 
 const sizes = imageSizes as unknown as Record<string, number[]>;
@@ -17,19 +18,37 @@ export default function GalleryCard({
   index,
   onClick,
 }: GalleryCardProps) {
-  const isVideo = /\.(mp4|webm|ogg)$/i.test(image);
+  const isDriveVideo = image.includes("drive.google.com");
+
+  const isVideo =
+    /\.(mp4|webm|ogg)$/i.test(image) || isDriveVideo;
+
+  const driveFileId = isDriveVideo
+    ? image.match(/\/file\/d\/([^/]+)/)?.[1]
+    : null;
+
+  const driveThumbnail = driveFileId
+    ? `https://drive.google.com/thumbnail?id=${driveFileId}&sz=w1200`
+    : "";
+
+  const [thumbnailFailed, setThumbnailFailed] = useState(false);
 
   const videoRef = useRef<HTMLVideoElement>(null);
 
-  // Play videos only while they are on screen
   useEffect(() => {
     const video = videoRef.current;
     if (!video) return;
+
     const io = new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting) video.play().catch(() => {});
-      else video.pause();
+      if (entry.isIntersecting) {
+        video.play().catch(() => {});
+      } else {
+        video.pause();
+      }
     });
+
     io.observe(video);
+
     return () => io.disconnect();
   }, []);
 
@@ -39,9 +58,37 @@ export default function GalleryCard({
       onClick={onClick}
       className="group relative block w-full overflow-hidden bg-black text-left"
     >
-      {/* MEDIA */}
+      {/* GOOGLE DRIVE VIDEO THUMBNAIL */}
 
-      {isVideo ? (
+      {isDriveVideo ? (
+        <div className="relative aspect-video w-full overflow-hidden bg-neutral-900">
+          {driveThumbnail && !thumbnailFailed ? (
+            <img
+              src={driveThumbnail}
+              alt={`Cinematic video ${index + 1}`}
+              loading="lazy"
+              referrerPolicy="no-referrer"
+              onError={() => setThumbnailFailed(true)}
+              className="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-[1.03]"
+            />
+          ) : (
+            <div className="flex h-full w-full flex-col items-center justify-center gap-3 bg-gradient-to-br from-neutral-900 via-neutral-800 to-black">
+              <span className="text-4xl text-white">▶</span>
+              <span className="text-[10px] tracking-[0.3em] text-white/60">
+                CINEMATIC FILM
+              </span>
+            </div>
+          )}
+
+          {!thumbnailFailed && (
+            <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
+              <span className="flex h-16 w-16 items-center justify-center rounded-full border border-white/40 bg-black/30 text-2xl text-white backdrop-blur-sm transition duration-500 group-hover:scale-110 group-hover:bg-black/50">
+                ▶
+              </span>
+            </div>
+          )}
+        </div>
+      ) : isVideo ? (
         <video
           src={image}
           poster={image.replace(/\.mp4$/i, ".jpg")}
