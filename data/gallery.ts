@@ -1,4 +1,13 @@
-export const gallery = {
+export const gallery = { 
+  cinematic: [
+  "https://drive.google.com/file/d/1-geyQxr5fKXFzNqa0o126mPsb9WJzLyD/preview",
+  "https://drive.google.com/file/d/1g7xhV8mIJ9Qqll7Mex0LUqND6-BlEK-4/preview",
+  "https://drive.google.com/file/d/1vqJw-4eZnyLfbUCoX9Cvv3avoYjB-Ehp/preview",
+  "https://drive.google.com/file/d/1L81FwnfoFS30oL-vRbK-NBBSiuIYxUGc/preview",
+  "https://drive.google.com/file/d/1zJ6u6KNfxumoFOoI5JMIPDdr0xwuvjHo/preview",
+  "https://drive.google.com/file/d/10cDF-kZDClpPhJGj0YR9084RE7lJhGgW/preview",
+  "https://drive.google.com/file/d/1L2yutlpJJDe3q2yG3rBd70xR1OdYtVj1/preview",
+],
   portraits: [
     "/images/portraits/img-1950.jpg",
     "/images/portraits/img-1951.jpg",
@@ -68,13 +77,5 @@ export const gallery = {
     
   ],
 
-  cinematic: [
-  "https://drive.google.com/file/d/1-geyQxr5fKXFzNqa0o126mPsb9WJzLyD/preview",
-  "https://drive.google.com/file/d/1g7xhV8mIJ9Qqll7Mex0LUqND6-BlEK-4/preview",
-  "https://drive.google.com/file/d/1vqJw-4eZnyLfbUCoX9Cvv3avoYjB-Ehp/preview",
-  "https://drive.google.com/file/d/1L81FwnfoFS30oL-vRbK-NBBSiuIYxUGc/preview",
-  "https://drive.google.com/file/d/1zJ6u6KNfxumoFOoI5JMIPDdr0xwuvjHo/preview",
-  "https://drive.google.com/file/d/10cDF-kZDClpPhJGj0YR9084RE7lJhGgW/preview",
-  "https://drive.google.com/file/d/1L2yutlpJJDe3q2yG3rBd70xR1OdYtVj1/preview",
-],
+ 
 };
