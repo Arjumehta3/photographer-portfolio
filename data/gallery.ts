@@ -19,7 +19,6 @@ export const gallery = {
     "/images/fashion/f3.jpg",
     "/images/fashion/f4.jpg",
     "/images/fashion/f5.jpg",
-    
     "/images/fashion/f7.jpg",
   ],
 
@@ -57,6 +56,6 @@ export const gallery = {
     "/images/cinematic/v1.mp4",
     "/images/cinematic/v2.mp4",
     "/images/cinematic/v3.mp4",
-    //"/images/cinematic/c1.jpg",
+    
   ],
 };
