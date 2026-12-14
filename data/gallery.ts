@@ -49,11 +49,11 @@ export const gallery = {
 
   ],
   bts: [
-    "/images/bts/v1.mp4",
     
-    "/images/bts/v3.mp4",
+    
+    
     "/images/bts/v4.mp4",
-    "/images/bts/v5.mp4",
+    
     
   ],
 
@@ -61,6 +61,8 @@ export const gallery = {
     "/images/cinematic/v1.mp4",
     "/images/cinematic/v2.mp4",
     "/images/cinematic/v3.mp4",
-    
+    "/images/cinematic/v4.mp4",
+    "/images/cinematic/v5.mp4",
+    "/images/cinematic/v6.mp4",
   ],
 };

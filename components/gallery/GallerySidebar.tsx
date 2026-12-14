@@ -7,7 +7,7 @@ const categories = [
   { name: "ALL WORK", slug: "" },
   { name: "PORTRAITS", slug: "portraits" },
   { name: "MOMENT", slug: "random" },
-  { name: "FASHION", slug: "fashion" },
+  
   { name: "EVENTS", slug: "events" },
   { name: "WILDLIFE", slug: "wildlife" },
   { name: "CINEMATIC", slug: "cinematic" },
