@@ -10,6 +10,11 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Shubham Bankoliya | Photographer",
   description: "Shubham Bankoliya — Photographer and Visual Storyteller",
+  icons: {
+    icon: "/images/hero/icon.jpeg",
+    shortcut: "/images/hero/icon.jpeg",
+    apple: "/images/hero/icon.jpeg",
+  },
 };
 
 export default function RootLayout({
