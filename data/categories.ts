@@ -45,6 +45,6 @@ export const categories = [
     name: "BTS",
     slug: "bts",
     description: "Behind the scenes.",
-    image: "/images/bts/bts-01.jpg",
+    image: "/images/bts/v3.jpeg",
   },
 ];

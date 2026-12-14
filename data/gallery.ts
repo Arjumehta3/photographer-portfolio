@@ -49,7 +49,7 @@ export const gallery = {
   bts: [
     "/images/bts/v1.mp4",
     "/images/bts/v2.mp4",
-    "/images/bts/v3.mp4",
+    
   ],
 
   cinematic: [
