@@ -19,7 +19,7 @@ export const gallery = {
     "/images/fashion/f3.jpg",
     "/images/fashion/f4.jpg",
     "/images/fashion/f5.jpg",
-    "/images/fashion/f6.JPG",
+    "/images/fashion/fashion-06.jpg",
   ],
 
   events: [
