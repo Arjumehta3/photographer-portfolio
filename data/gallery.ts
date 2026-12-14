@@ -7,7 +7,7 @@ export const gallery = {
     "/images/portraits/f3.jpg",
     "/images/portraits/f4.jpg",
     "/images/portraits/f5.jpg",
-    "/images/portraits/f6.jpg",
+    "/images/portraits/portraits-06.jpg",
   ],
 
   random: [
