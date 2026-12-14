@@ -56,6 +56,6 @@ export const gallery = {
     "/images/cinematic/v1.mp4",
     "/images/cinematic/v2.mp4",
     "/images/cinematic/v3.mp4",
-    "/images/cinematic/c1.jpg",
+    //"/images/cinematic/c1.jpg",
   ],
 };

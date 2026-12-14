@@ -1,4 +1,10 @@
-export const categories = [
+export const categories = [{
+    name: "Events",
+    slug: "events",
+    description: "Energy, people and atmosphere.",
+    image: "/images/events/img-1467.jpg",
+  },
+  
   {
     name: "Portraits",
     slug: "portraits",
@@ -20,12 +26,7 @@ export const categories = [
     image: "/images/fashion/f1.jpg",
   },
 
-  {
-    name: "Events",
-    slug: "events",
-    description: "Energy, people and atmosphere.",
-    image: "/images/events/img-1467.jpg",
-  },
+  
 
   {
     name: "Wildlife",
