@@ -2,7 +2,7 @@ export const gallery = {
   portraits: [
     "/images/portraits/img-1950.jpg",
     "/images/portraits/img-1951.jpg",
-    "/images/portraits/p1.jpeg",
+    
   ],
 
   random: [
@@ -19,7 +19,7 @@ export const gallery = {
     "/images/fashion/f3.jpg",
     "/images/fashion/f4.jpg",
     "/images/fashion/f5.jpg",
-    //"/images/fashion/f6.jpg",
+    
     "/images/fashion/f7.jpg",
   ],
 
