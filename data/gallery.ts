@@ -2,7 +2,12 @@ export const gallery = {
   portraits: [
     "/images/portraits/img-1950.jpg",
     "/images/portraits/img-1951.jpg",
-    
+    "/images/portraits/f1.jpg",
+    "/images/portraits/f2.jpg",
+    "/images/portraits/f3.jpg",
+    "/images/portraits/f4.jpg",
+    "/images/portraits/f5.jpg",
+    "/images/portraits/fashion-06.jpg",
   ],
 
   random: [

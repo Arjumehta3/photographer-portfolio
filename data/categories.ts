@@ -4,7 +4,7 @@ export const categories = [{
     description: "Energy, people and atmosphere.",
     image: "/images/events/img-1467.jpg",
   },
-  
+
   {
     name: "Portraits",
     slug: "portraits",
@@ -19,12 +19,7 @@ export const categories = [{
     image: "/images/random/r4.jpg",
   },
 
-  {
-    name: "Fashion",
-    slug: "fashion",
-    description: "Style captured through my perspective.",
-    image: "/images/fashion/f1.jpg",
-  },
+  
 
   
 
