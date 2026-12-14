@@ -67,6 +67,7 @@ export const gallery = {
   "https://drive.google.com/file/d/1vqJw-4eZnyLfbUCoX9Cvv3avoYjB-Ehp/preview",
   "https://drive.google.com/file/d/1L81FwnfoFS30oL-vRbK-NBBSiuIYxUGc/preview",
   "https://drive.google.com/file/d/1zJ6u6KNfxumoFOoI5JMIPDdr0xwuvjHo/preview",
+  "https://drive.google.com/file/d/10cDF-kZDClpPhJGj0YR9084RE7lJhGgW/preview",
   
 ],
 };
