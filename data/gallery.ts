@@ -60,7 +60,7 @@ export const gallery = {
     "/images/wildlife/img-1860.jpg",
     "/images/wildlife/img-1861.jpg",
     "/images/wildlife/w1.jpeg",
-    "/images/wildlife/w2.jpg",
+    "/images/wildlife/w2.jpeg",
     
 
   ],
