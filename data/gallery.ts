@@ -7,8 +7,8 @@ export const gallery = {
     "/images/portraits/f3.jpg",
     "/images/portraits/f4.jpg",
     "/images/portraits/f5.jpg",
-    "/images/portraits/f7.png",
-    "/images/portraits/f8.png",
+    "/images/portraits/f7.PNG",
+    "/images/portraits/f8.PNG",
     
   ],
 
