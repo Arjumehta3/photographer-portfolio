@@ -26,7 +26,7 @@ export default function AboutSection() {
           <div className="flex justify-center lg:justify-start">
             <div className="w-full max-w-xl overflow-hidden">
               <Image width={1600} height={2400} sizes="(min-width:1024px) 50vw, 100vw"
-                src="/images/about/behind-camera.jpg"
+                src="/images/about/behind-camera.jpeg"
                 alt="Shubham Bankoliya behind the camera"
                 className="h-auto max-h-[540px] w-full object-contain transition duration-700 hover:scale-[1.02]"
               />
