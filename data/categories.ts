@@ -9,7 +9,7 @@ export const categories = [{
     name: "Portraits",
     slug: "portraits",
     description: "Faces, emotions and stories.",
-    image: "/images/portraits/p6.jpeg",
+    image: "/images/portraits/f6.jpg",
   },
 
   {
