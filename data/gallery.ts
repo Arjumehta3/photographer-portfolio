@@ -39,7 +39,7 @@ export const gallery = {
     "/images/events/img-1067.jpg",
     "/images/events/e4.jpg",
     "/images/events/e5.jpg",
-    "/images/events/e1.jpg",
+    "/images/events/e1.PNG",
   ],
   wildlife: [
     "/images/wildlife/img-1196.jpg",
