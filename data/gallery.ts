@@ -19,7 +19,7 @@ export const gallery = {
     "/images/fashion/f3.jpg",
     "/images/fashion/f4.jpg",
     "/images/fashion/f5.jpg",
-    "/images/fashion/f6.jpg",
+    //"/images/fashion/f6.jpg",
     "/images/fashion/f7.jpg",
   ],
 
@@ -41,14 +41,15 @@ export const gallery = {
     "/images/wildlife/img-1124.jpg",
     "/images/wildlife/img-1860.jpg",
     "/images/wildlife/img-1861.jpg",
-    "/images/wildlife/w1.jpeg",
-    "/images/wildlife/w2.jpeg",
-    "/images/wildlife/w3.jpeg",
+    
 
   ],
   bts: [
     "/images/bts/v1.mp4",
     "/images/bts/v2.mp4",
+    "/images/bts/v3.mp4",
+    "/images/bts/v4.mp4",
+    "/images/bts/v5.mp4",
     
   ],
 
