@@ -47,6 +47,8 @@ export const gallery = {
     "/images/wildlife/img-1124.jpg",
     "/images/wildlife/img-1860.jpg",
     "/images/wildlife/img-1861.jpg",
+    "/images/wildlife/w1.jpeg",
+    "/images/wildlife/w2.jpeg",
     
 
   ],
@@ -55,6 +57,8 @@ export const gallery = {
     "https://drive.google.com/file/d/14KNSmLqr-9bTd6tzymuKA9Xax8u6DFBi/preview",
     "https://drive.google.com/file/d/17a1nRHSxBz1aHZmHfR-f7zH1iMCeMMHV/preview",
     "https://drive.google.com/file/d/1pxEOgZV-SRMtKQZn8EBTIp3ycbAvb1Xx/preview",
+    "https://drive.google.com/file/d/1wkJ-pVo4tKZjI9jm3yAY2tuio_5xZixX/preview",
+    "https://drive.google.com/file/d/1QgKt92EmRgcaLenC-pN0fzl6CsKWQRDc/preview",
     
     
     
