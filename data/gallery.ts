@@ -54,6 +54,7 @@ export const gallery = {
     "https://drive.google.com/file/d/1GyoiZdiRXLsUJQfVnBMwwL_Nb6XGY-tp/preview",
     "https://drive.google.com/file/d/14KNSmLqr-9bTd6tzymuKA9Xax8u6DFBi/preview",
     "https://drive.google.com/file/d/17a1nRHSxBz1aHZmHfR-f7zH1iMCeMMHV/preview",
+    "https://drive.google.com/file/d/1pxEOgZV-SRMtKQZn8EBTIp3ycbAvb1Xx/preview",
     
     
     
@@ -68,6 +69,6 @@ export const gallery = {
   "https://drive.google.com/file/d/1L81FwnfoFS30oL-vRbK-NBBSiuIYxUGc/preview",
   "https://drive.google.com/file/d/1zJ6u6KNfxumoFOoI5JMIPDdr0xwuvjHo/preview",
   "https://drive.google.com/file/d/10cDF-kZDClpPhJGj0YR9084RE7lJhGgW/preview",
-  
+  "https://drive.google.com/file/d/1L2yutlpJJDe3q2yG3rBd70xR1OdYtVj1/preview",
 ],
 };
