@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import Link from "next/link";
 import { featuredStory } from "@/data/stories";
@@ -36,14 +37,16 @@ export default function FeaturedStory() {
         </div>
 
         {/* Right Image */}
-        {/* Right Image */}
-<div className="flex w-full items-center justify-center">
-  <Image width={2400} height={1595} sizes="(min-width:1024px) 55vw, 100vw"
-    src={featuredStory.image}
-    alt={featuredStory.title}
-    className="block h-auto max-h-[75vh] w-full object-contain transition duration-700 hover:scale-[1.02]"
-  />
-</div>
+        <div className="flex w-full items-center justify-center">
+          <Image
+            width={2400}
+            height={1595}
+            sizes="(min-width:1024px) 55vw, 100vw"
+            src="/images/hero/story1.png"
+            alt={featuredStory.title}
+            className="block h-auto max-h-[75vh] w-full object-contain transition duration-700 hover:scale-[1.02]"
+          />
+        </div>
 
       </div>
     </section>
