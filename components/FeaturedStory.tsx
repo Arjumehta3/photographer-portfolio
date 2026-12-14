@@ -42,7 +42,7 @@ export default function FeaturedStory() {
             width={2400}
             height={1595}
             sizes="(min-width:1024px) 55vw, 100vw"
-            src="/images/hero/story1.png"
+            src="/images/featured/story1.PNG"
             alt={featuredStory.title}
             className="block h-auto max-h-[75vh] w-full object-contain transition duration-700 hover:scale-[1.02]"
           />
